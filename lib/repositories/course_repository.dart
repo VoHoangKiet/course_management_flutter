@@ -1,4 +1,4 @@
-import 'package:demo_1/common/api/api_client.dart';
+import 'package:demo_1/shared/common/api/api_client.dart';
 import '../models/course.dart';
 import 'dart:convert';
 

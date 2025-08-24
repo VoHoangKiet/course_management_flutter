@@ -1,7 +1,6 @@
 // Presentation Layer - Home Page với Navigation
 import 'package:flutter/material.dart';
 import 'user_list_page.dart';
-import 'todo_list_page.dart';
 import 'course_management_page.dart';
 
 class HomePage extends StatefulWidget {
@@ -16,7 +15,6 @@ class _HomePageState extends State<HomePage> {
 
   final List<Widget> _pages = [
     const UserListPage(),
-    const TodoListPage(),
     const CourseManagementPage(),
   ];
 
@@ -39,10 +37,6 @@ class _HomePageState extends State<HomePage> {
           BottomNavigationBarItem(
             icon: Icon(Icons.people),
             label: 'Users',
-          ),
-          BottomNavigationBarItem(
-            icon: Icon(Icons.task_alt),
-            label: 'Todos',
           ),
           BottomNavigationBarItem(
             icon: Icon(Icons.school),

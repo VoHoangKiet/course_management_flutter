@@ -1,5 +1,5 @@
+import 'package:demo_1/features/users/domain/entities/user.dart';
 import 'package:flutter/material.dart';
-import '../models/user.dart';
 
 class EditUserPage extends StatefulWidget {
   final User user;

@@ -1,11 +1,11 @@
-import 'package:demo_1/blocs/user/user_bloc.dart';
-import 'package:demo_1/blocs/user/user_event.dart';
-import 'package:demo_1/blocs/user/user_state.dart';
-import 'package:demo_1/common/api/api_client.dart';
 import 'package:demo_1/common/const/api_const.dart';
+import 'package:demo_1/features/users/data/repositories/user_repository.dart';
+import 'package:demo_1/features/users/presentation/blocs/user_bloc.dart';
+import 'package:demo_1/features/users/presentation/blocs/user_event.dart';
+import 'package:demo_1/features/users/presentation/blocs/user_state.dart';
+import 'package:demo_1/shared/common/api/api_client.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import '../../repositories/user_repository.dart';
 import 'add_user_page.dart';
 import '../widgets/user/user_search_bar.dart';
 import '../widgets/user/user_empty_view.dart';

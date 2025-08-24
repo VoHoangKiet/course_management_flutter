@@ -1,7 +1,7 @@
-import 'package:demo_1/blocs/user/user_event.dart';
-import 'package:demo_1/blocs/user/user_state.dart';
-import 'package:demo_1/models/user.dart';
-import 'package:demo_1/repositories/user_repository.dart';
+import 'package:demo_1/features/users/data/repositories/user_repository.dart';
+import 'package:demo_1/features/users/domain/entities/user.dart';
+import 'package:demo_1/features/users/presentation/blocs/user_event.dart';
+import 'package:demo_1/features/users/presentation/blocs/user_state.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 class UserBloc extends Bloc<UserEvent, UserState> {

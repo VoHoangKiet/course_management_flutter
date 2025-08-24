@@ -1,9 +1,7 @@
 // Presentation Layer - Home Page với Navigation
+import 'package:demo_1/views/course_management_page.dart';
 import 'package:flutter/material.dart';
 import '../../../users/presentation/pages/user_list_page.dart';
-import '../../../todos/presentation/pages/todo_list_page.dart';
-import '../../../courses/presentation/pages/course_management_page.dart';
-import '../../../../core/constants/app_constants.dart';
 
 class HomePage extends StatefulWidget {
   const HomePage({super.key});
@@ -17,7 +15,6 @@ class _HomePageState extends State<HomePage> {
 
   final List<Widget> _pages = [
     const UserListPage(),
-    const TodoListPage(),
     const CourseManagementPage(),
   ];
 

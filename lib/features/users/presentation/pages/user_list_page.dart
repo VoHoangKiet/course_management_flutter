@@ -1,15 +1,14 @@
+import 'package:demo_1/common/const/api_const.dart';
+import 'package:demo_1/views/add_user_page.dart';
+import 'package:demo_1/widgets/user/user_empty_view.dart';
+import 'package:demo_1/widgets/user/user_list_view.dart';
+import 'package:demo_1/widgets/user/user_search_bar.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import '../../data/repositories/user_repository.dart';
-import '../../data/services/user_service.dart';
 import '../blocs/user_bloc.dart';
 import '../blocs/user_event.dart';
 import '../blocs/user_state.dart';
-import '../widgets/user_search_bar.dart';
-import '../widgets/user_empty_view.dart';
-import '../widgets/user_list_view.dart';
-import 'add_user_page.dart';
-import '../../../../core/constants/api_constants.dart';
 import '../../../../shared/common/api/api_client.dart';
 
 class UserListPage extends StatelessWidget {
@@ -17,9 +16,8 @@ class UserListPage extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final ApiClient client = ApiClient(
-        baseUrl: "http://localhost:10990", 
-        token: defaultToken);
+    final ApiClient client =
+        ApiClient(baseUrl: "http://localhost:10990", token: defaultToken);
     return BlocProvider(
       create: (_) => UserBloc(UserRepositoryImpl(client))..add(FetchUsers()),
       child: const _UserManagementView(),

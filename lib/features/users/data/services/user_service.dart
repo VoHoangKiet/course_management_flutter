@@ -1,7 +1,7 @@
 // Business Logic Layer - Service
 import 'package:demo_1/dtos/user/user_create_dto.dart';
+import 'package:demo_1/features/users/domain/entities/user.dart';
 
-import '../models/user.dart';
 import '../repositories/user_repository.dart';
 
 class UserService {

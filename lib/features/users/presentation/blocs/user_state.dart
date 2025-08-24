@@ -1,4 +1,5 @@
-import 'package:demo_1/models/user.dart';
+
+import 'package:demo_1/features/users/domain/entities/user.dart';
 
 abstract class UserState {}
 

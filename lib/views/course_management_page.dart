@@ -1,5 +1,5 @@
-import 'package:demo_1/common/api/api_client.dart';
 import 'package:demo_1/common/const/api_const.dart';
+import 'package:demo_1/shared/common/api/api_client.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:demo_1/repositories/course_repository.dart';

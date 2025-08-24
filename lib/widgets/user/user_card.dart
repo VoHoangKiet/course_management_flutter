@@ -1,6 +1,6 @@
+import 'package:demo_1/features/users/domain/entities/user.dart';
 import 'package:demo_1/views/edit_user_page.dart';
 import 'package:flutter/material.dart';
-import '../../models/user.dart';
 
 class UserCard extends StatelessWidget {
   final User user;
