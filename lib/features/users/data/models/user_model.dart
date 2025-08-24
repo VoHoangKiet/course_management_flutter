@@ -33,6 +33,7 @@ class UserModel extends User {
     );
   }
 
+  @override
   Map<String, dynamic> toJson() {
     return {
       'user_id': id,
@@ -44,6 +45,7 @@ class UserModel extends User {
     };
   }
 
+  @override
   UserModel copyWith({
     int? id,
     String? name,
